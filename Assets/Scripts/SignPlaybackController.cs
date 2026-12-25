@@ -127,6 +127,13 @@ public class SignPlaybackController : MonoBehaviour
 
     private IEnumerator PlaybackRoutine(List<AnimationClip> clips)
     {
+        // Swapping the clip during a fade breaks the pose for a frame, so let a return to idle finish first.
+        while (targetAnimator.IsInTransition(0) && targetAnimator.GetNextAnimatorStateInfo(0).IsName(IdleState))
+            yield return null;
+        // The first sign blends in from idle. One that interrupts another sign still cuts in,
+        // because both use the same state and the old pose is gone once the clip is swapped.
+        bool blendIn = !targetAnimator.IsInTransition(0) &&
+                       targetAnimator.GetCurrentAnimatorStateInfo(0).IsName(IdleState);
         foreach (var clip in clips)
         {
             CurrentClip = clip;
@@ -134,7 +141,9 @@ public class SignPlaybackController : MonoBehaviour
             float speed = database != null ? database.GetPlaybackSpeed(clip) : 1f;
             targetAnimator.speed = speed;
             // Each sign restarts at frame zero, including repeated letters.
-            targetAnimator.Play(SignState, 0, 0f);
+            if (blendIn) targetAnimator.CrossFadeInFixedTime(SignState, crossFadeDuration, 0, 0f);
+            else targetAnimator.Play(SignState, 0, 0f);
+            blendIn = false;
             yield return new WaitForSeconds(Mathf.Max(clip.length / speed, 0.01f));
         }
         _playbackRoutine = null;

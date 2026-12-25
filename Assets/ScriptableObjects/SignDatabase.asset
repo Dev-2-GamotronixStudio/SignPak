@@ -118,3 +118,163 @@ MonoBehaviour:
     textMatch: Z
     clip: {fileID: 7400000, guid: d40a08537c1be3c4598034a85ff4d661, type: 2}
     playbackSpeed: 1
+  - glossId: 27
+    textMatch: "\u0622"
+    clip: {fileID: 7400000, guid: 84ffece9bcf502d40a6dba107ee4eb45, type: 2}
+    playbackSpeed: 1
+  - glossId: 28
+    textMatch: "\u0627"
+    clip: {fileID: 7400000, guid: 07ed8c27f5e97764b9430be77d942c38, type: 2}
+    playbackSpeed: 1
+  - glossId: 29
+    textMatch: "\u0628"
+    clip: {fileID: 7400000, guid: cc9d02899d25f8f4884c495aec594956, type: 2}
+    playbackSpeed: 1
+  - glossId: 30
+    textMatch: "\u067E"
+    clip: {fileID: 7400000, guid: fb990511929a84545aff34cc9e4c68c7, type: 2}
+    playbackSpeed: 1
+  - glossId: 31
+    textMatch: "\u062A"
+    clip: {fileID: 7400000, guid: cc87392b6269d9c409a8cc2cf9a0830f, type: 2}
+    playbackSpeed: 1
+  - glossId: 32
+    textMatch: "\u0679"
+    clip: {fileID: 7400000, guid: e990738a9287c014cae266f51617e52e, type: 2}
+    playbackSpeed: 1
+  - glossId: 33
+    textMatch: "\u062B"
+    clip: {fileID: 7400000, guid: 36a5897063fa3c4499c5b7c02a8068b6, type: 2}
+    playbackSpeed: 1
+  - glossId: 34
+    textMatch: "\u062C"
+    clip: {fileID: 7400000, guid: 1bd041d350b414848ba2f242fcac986b, type: 2}
+    playbackSpeed: 1
+  - glossId: 35
+    textMatch: "\u0686"
+    clip: {fileID: 7400000, guid: 065ff44ea2d255c4dbffa0bdb97c0849, type: 2}
+    playbackSpeed: 1
+  - glossId: 36
+    textMatch: "\u062D"
+    clip: {fileID: 7400000, guid: acabf8347a97c8445ac4df6aa251f23d, type: 2}
+    playbackSpeed: 1
+  - glossId: 37
+    textMatch: "\u062E"
+    clip: {fileID: 7400000, guid: dabe896b86dc7cf40a0ade55c55a94e2, type: 2}
+    playbackSpeed: 1
+  - glossId: 38
+    textMatch: "\u062F"
+    clip: {fileID: 7400000, guid: bc3cebc0bdfeb934fa23e3710df88cf3, type: 2}
+    playbackSpeed: 1
+  - glossId: 39
+    textMatch: "\u0688"
+    clip: {fileID: 7400000, guid: 42def31ce84cbef4a98176e761c9a130, type: 2}
+    playbackSpeed: 1
+  - glossId: 40
+    textMatch: "\u0630"
+    clip: {fileID: 7400000, guid: f39d5975b01166647931d140c26e7ca7, type: 2}
+    playbackSpeed: 1
+  - glossId: 41
+    textMatch: "\u0631"
+    clip: {fileID: 7400000, guid: 6f6d8f1b97a3a574fa163c816d8471c9, type: 2}
+    playbackSpeed: 1
+  - glossId: 42
+    textMatch: "\u0691"
+    clip: {fileID: 7400000, guid: f6c48cd9110fcb444a439fa4cb5ab52b, type: 2}
+    playbackSpeed: 1
+  - glossId: 43
+    textMatch: "\u0632"
+    clip: {fileID: 7400000, guid: efe23ada55a938f48bed9985de2f640d, type: 2}
+    playbackSpeed: 1
+  - glossId: 44
+    textMatch: "\u0698"
+    clip: {fileID: 7400000, guid: ce6a31c0c72fa9c4993524d36d2b340a, type: 2}
+    playbackSpeed: 1
+  - glossId: 45
+    textMatch: "\u0633"
+    clip: {fileID: 7400000, guid: 6d26bf785e9b4c84dbdb2b2ce4ec7f20, type: 2}
+    playbackSpeed: 1
+  - glossId: 46
+    textMatch: "\u0634"
+    clip: {fileID: 7400000, guid: f035bfda4f33301418ed4342d3063d04, type: 2}
+    playbackSpeed: 1
+  - glossId: 47
+    textMatch: "\u0635"
+    clip: {fileID: 7400000, guid: bc8f40ed4e09bc8479b91251d2679c77, type: 2}
+    playbackSpeed: 1
+  - glossId: 48
+    textMatch: "\u0636"
+    clip: {fileID: 7400000, guid: 1cacfb1694f5ba74aa47e50e52b9478f, type: 2}
+    playbackSpeed: 1
+  - glossId: 49
+    textMatch: "\u0637"
+    clip: {fileID: 7400000, guid: d4b262cfa4867244097a45cfdcf22e8b, type: 2}
+    playbackSpeed: 1
+  - glossId: 50
+    textMatch: "\u0638"
+    clip: {fileID: 7400000, guid: 176f57bb03729b14d94a10106c094b5a, type: 2}
+    playbackSpeed: 1
+  - glossId: 51
+    textMatch: "\u0639"
+    clip: {fileID: 7400000, guid: 00694acb8f6a8dc46bf0deece7fb43ea, type: 2}
+    playbackSpeed: 1
+  - glossId: 52
+    textMatch: "\u063A"
+    clip: {fileID: 7400000, guid: af925abdf3d27334c894036f14a00c99, type: 2}
+    playbackSpeed: 1
+  - glossId: 53
+    textMatch: "\u0641"
+    clip: {fileID: 7400000, guid: 031e6b8d69f4d2346b5def9fdd160774, type: 2}
+    playbackSpeed: 1
+  - glossId: 54
+    textMatch: "\u0642"
+    clip: {fileID: 7400000, guid: bda2d9f3981dbea4b872d54f900c72c1, type: 2}
+    playbackSpeed: 1
+  - glossId: 55
+    textMatch: "\u06A9"
+    clip: {fileID: 7400000, guid: b7f1e78b04dc5a742a666af11f4a9d6e, type: 2}
+    playbackSpeed: 1
+  - glossId: 56
+    textMatch: "\u06AF"
+    clip: {fileID: 7400000, guid: 5e5ff5d6b9b639544974f0222f2e1eab, type: 2}
+    playbackSpeed: 1
+  - glossId: 57
+    textMatch: "\u0644"
+    clip: {fileID: 7400000, guid: 5e55bd768a827ed4cb6049004649498b, type: 2}
+    playbackSpeed: 1
+  - glossId: 58
+    textMatch: "\u0645"
+    clip: {fileID: 7400000, guid: d7bf7269cd4671f47a96b3f6b7c33df8, type: 2}
+    playbackSpeed: 1
+  - glossId: 59
+    textMatch: "\u0646"
+    clip: {fileID: 7400000, guid: 7f54fe061e4f10048be69cb9a1be6f13, type: 2}
+    playbackSpeed: 1
+  - glossId: 60
+    textMatch: "\u06BA"
+    clip: {fileID: 7400000, guid: 0cc8e2eea10aba94ab599cd13f4b8e0e, type: 2}
+    playbackSpeed: 1
+  - glossId: 61
+    textMatch: "\u0648"
+    clip: {fileID: 7400000, guid: dc66be352ca39314aa34279fc53dff22, type: 2}
+    playbackSpeed: 1
+  - glossId: 62
+    textMatch: "\u06C1"
+    clip: {fileID: 7400000, guid: d47cde8214c0a6548bdd5192ccf4d938, type: 2}
+    playbackSpeed: 1
+  - glossId: 63
+    textMatch: "\u06BE"
+    clip: {fileID: 7400000, guid: 8250fc4e6e53f71428c57b2a120753ed, type: 2}
+    playbackSpeed: 1
+  - glossId: 64
+    textMatch: "\u0621"
+    clip: {fileID: 7400000, guid: 7c847cc9ac8921842bd1ba236507932e, type: 2}
+    playbackSpeed: 1
+  - glossId: 65
+    textMatch: "\u06CC"
+    clip: {fileID: 7400000, guid: 16b5528e85254d84b8715fb647ea24ed, type: 2}
+    playbackSpeed: 1
+  - glossId: 66
+    textMatch: "\u06D2"
+    clip: {fileID: 7400000, guid: a1c2f4d3dfebafc47bafe129d96780cd, type: 2}
+    playbackSpeed: 1
